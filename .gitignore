@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.env
+*.egg-info/
+dist/
+build/
+.vscode/
+.idea/
+*.log
+examples/sample_videos/*
+!examples/sample_videos/.gitkeep
+examples/example_outputs/*
+!examples/example_outputs/.gitkeep
